@@ -1,0 +1,43 @@
+# Overview
+We intend to design a Linux image that contains a VPN server to be used from within someone's home. This image will be loaded onto a Raspberry Pi 3b+. There will be an attached LCD that displays the status of the VPN such as the number of clients currently connected, the static IP address of the device, and the status of the network. A kernel module will be created that interfaces with the LCD and allows us to issue write, clear, and move cursor commands. The raspberry Pi's I2C module will be utilized in order to communicate with the LCD inside the LCD module. 
+
+# Target Build System
+We intend to use buildroot to generate the Raspbian Linux image as it already has the capabilities to do so. 
+
+#Hardware Platform
+We intend to use the Raspberry Pi 3b+.
+The Raspberry Pi already has a built in module for I2C, this can be [enabled in buildroot](https://openest.io/en/2020/01/18/activate-raspberry-pi-4-i2c-bus/).
+[Link on using I2C on Pi](https://learn.sparkfun.com/tutorials/raspberry-pi-spi-and-i2c-tutorial/all)
+[Link on using Buildroot with Pi](https://cellux.github.io/articles/diy-linux-with-buildroot-part-1/)
+
+# Open Source Projects
+We intend to utilize an open source [user space LCD driver .c file](https://github.com/eeenjoy/I2C_LCD2004/blob/master/For_Raspberry_Pi/C/i2c_lcd2004_test.c) that will allow us to better understand how to use the I2C module to communicate with the LCD. 
+
+# Previously used Content
+We will likely use the aesdchar driver as a reference so that we can use the ioctl and llseek function to issue commands to the LCD.
+
+# New Content
+We have not created a Buildroot image for a Raspberry Pi before. We have not used a module (the I2C module) within another module (LCD module) before. We have not configured a VPN server to be running on a Linux image. 
+
+# Shared Material
+N/A
+
+# Source Code Organization 
+Buildroot or Yocto Repository will be hosted at [TBD]
+
+ApplicationX code will be hosted in in a repository at [TBD]
+
+We request X additional repositories for application Y and Z.
+
+# Group Overview
+Ayden: Creating VPN server and Buildroot responsibilities.
+Martin: I2C module and user space interaction with LCD.
+Nick: LCD kernel module including ioctl, llseek, and write functionality.
+
+# Team Project Members
+Ayden Blotnick
+Martin Lennartz
+Nick Brubaker
+
+# Schedule Page
+...........
