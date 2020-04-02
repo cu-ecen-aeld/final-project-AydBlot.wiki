@@ -27,7 +27,9 @@ We intend to utilize an open source [user space LCD driver .c file](https://gith
 We will likely use the aesdchar driver as a reference so that we can use the ioctl and llseek function to issue commands to the LCD.
 
 # New Content
-We have not created a Buildroot image for a Raspberry Pi before. We have not used a module (the I2C module) within another module (LCD module) before. We have not configured a VPN server to be running on a Linux image. 
+* We have not created a Buildroot image for a Raspberry Pi before. 
+* We have not used a module (the I2C module) within another module (LCD module) before. 
+* We have not configured a VPN server to be running on a Linux image. 
 
 # Shared Material
 N/A
