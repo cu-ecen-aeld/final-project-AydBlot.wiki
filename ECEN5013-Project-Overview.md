@@ -1,6 +1,8 @@
 # Overview
 We intend to design a Linux image that contains a VPN server to be used from within someone's home. This image will be loaded onto a Raspberry Pi 3b+. There will be an attached LCD that displays the status of the VPN such as the number of clients currently connected, the static IP address of the device, and the status of the network. A kernel module will be created that interfaces with the LCD and allows us to issue write, clear, and move cursor commands. The raspberry Pi's I2C module will be utilized in order to communicate with the LCD inside the LCD module. 
 
+
+
 # Target Build System
 We intend to use buildroot to generate the Raspbian Linux image as it already has the capabilities to do so. 
 
@@ -11,6 +13,8 @@ The Raspberry Pi already has a built in module for I2C, this can be [enabled in 
 [Link on using I2C on Pi](https://learn.sparkfun.com/tutorials/raspberry-pi-spi-and-i2c-tutorial/all)
 
 [Link on using Buildroot with Pi](https://cellux.github.io/articles/diy-linux-with-buildroot-part-1/)
+
+[Link on setting up a VPN server with a Pi](https://pimylifeup.com/raspberry-pi-vpn-server/)
 
 # Open Source Projects
 We intend to utilize an open source [user space LCD driver .c file](https://github.com/eeenjoy/I2C_LCD2004/blob/master/For_Raspberry_Pi/C/i2c_lcd2004_test.c) that will allow us to better understand how to use the I2C module to communicate with the LCD. 
