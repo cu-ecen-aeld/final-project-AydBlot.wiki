@@ -7,7 +7,9 @@ We intend to use buildroot to generate the Raspbian Linux image as it already ha
 #Hardware Platform
 We intend to use the Raspberry Pi 3b+.
 The Raspberry Pi already has a built in module for I2C, this can be [enabled in buildroot](https://openest.io/en/2020/01/18/activate-raspberry-pi-4-i2c-bus/).
+
 [Link on using I2C on Pi](https://learn.sparkfun.com/tutorials/raspberry-pi-spi-and-i2c-tutorial/all)
+
 [Link on using Buildroot with Pi](https://cellux.github.io/articles/diy-linux-with-buildroot-part-1/)
 
 # Open Source Projects
