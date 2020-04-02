@@ -50,7 +50,9 @@ Nick: LCD kernel module including ioctl, llseek, and write functionality.
 
 # Team Project Members
 Ayden Blotnick
+
 Martin Lennartz
+
 Nick Brubaker
 
 # Schedule Page
