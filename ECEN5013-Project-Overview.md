@@ -8,7 +8,7 @@ We intend to design a Linux image that contains a VPN server to be used from wit
 # Target Build System
 We intend to use buildroot to generate the Raspbian Linux image as it already has the capabilities to do so. 
 
-#Hardware Platform
+# Hardware Platform
 We intend to use the Raspberry Pi 3b+.
 The Raspberry Pi already has a built in module for I2C, this can be [enabled in buildroot](https://openest.io/en/2020/01/18/activate-raspberry-pi-4-i2c-bus/).
 
