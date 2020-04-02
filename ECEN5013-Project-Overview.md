@@ -43,7 +43,9 @@ We request X additional repositories for application Y and Z.
 
 # Group Overview
 Ayden: Creating VPN server and Buildroot responsibilities.
+
 Martin: I2C module and user space interaction with LCD.
+
 Nick: LCD kernel module including ioctl, llseek, and write functionality.
 
 # Team Project Members
