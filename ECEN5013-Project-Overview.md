@@ -2,6 +2,8 @@
 We intend to design a Linux image that contains a VPN server to be used from within someone's home. This image will be loaded onto a Raspberry Pi 3b+. There will be an attached LCD that displays the status of the VPN such as the number of clients currently connected, the static IP address of the device, and the status of the network. A kernel module will be created that interfaces with the LCD and allows us to issue write, clear, and move cursor commands. The raspberry Pi's I2C module will be utilized in order to communicate with the LCD inside the LCD module. 
 
 
+![Project Block Diagram](https://github.com/cu-ecen-5013/final-project-AydBlot/blob/master/ECEN5013_diagram_finalProject.png)
+
 
 # Target Build System
 We intend to use buildroot to generate the Raspbian Linux image as it already has the capabilities to do so. 
