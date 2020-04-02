@@ -18,6 +18,8 @@ The Raspberry Pi already has a built in module for I2C, this can be [enabled in 
 
 [Link on setting up a VPN server with a Pi](https://pimylifeup.com/raspberry-pi-vpn-server/)
 
+We intend to purchase our own hardware for this project.
+
 # Open Source Projects
 We intend to utilize an open source [user space LCD driver .c file](https://github.com/eeenjoy/I2C_LCD2004/blob/master/For_Raspberry_Pi/C/i2c_lcd2004_test.c) that will allow us to better understand how to use the I2C module to communicate with the LCD. 
 
