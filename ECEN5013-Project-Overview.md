@@ -35,7 +35,7 @@ We will likely use the aesdchar driver as a reference so that we can use the ioc
 N/A
 
 # Source Code Organization 
-Buildroot or Yocto Repository will be hosted at [TBD]
+Buildroot Repository will be hosted at: https://github.com/cu-ecen-5013/final-project-AydBlot
 
 ApplicationX code will be hosted in in a repository at [TBD]
 
