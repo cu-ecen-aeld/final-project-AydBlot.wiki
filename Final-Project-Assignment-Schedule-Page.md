@@ -14,11 +14,11 @@ Status icons used in the status column:
 ## Project Backlog
 | Target Milestone | Status             | Owner            | Issue Link       |
 | ---------------- | -------------      | ---------------- | ---------------- |
-| Sprint 1     | :x:  | Nick              | [Create empty LCD module](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/1) |
-| Sprint 1     | :red_circle:  | Martin             | Create userspace program that writes to LCD using existing libray |
+| Sprint 1     | :x:  | Nick              | [Create empty LCD module](https://github.com/cu-ecen-5013/final-project-AydBlot/issues/1) |
 | Sprint 1     | :x:  | Ayden              | Create starting buildroot config |
-| Sprint 1     | :red_circle:       | Nick              | [Add module to image](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/2) |
-| Sprint 1     | :red_circle:                 | Nick             | [Implement writing in LCD module] () |
+| Sprint 1     | :red_circle:  | Martin             | Create userspace program that writes to LCD using existing library |
+| Sprint 1     | :red_circle:       | Nick              | [Add module to image](https://github.com/cu-ecen-5013/final-project-AydBlot/issues/2) |
+| Sprint 1     | :red_circle:                 | Nick             | [Implement writing in LCD module](https://github.com/cu-ecen-5013/final-project-AydBlot/issues/3) |
 | Sprint 2     | :x:  | Ayden              | Setup custom VPN on board |
 | Sprint 2     | :red_circle:                 | Nick             | Implement seeking in LCD module |
 | Sprint 2     | :red_circle:                 | Nick             | Implement basic LCD control ioctl commands|
