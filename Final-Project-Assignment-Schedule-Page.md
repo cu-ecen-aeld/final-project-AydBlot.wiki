@@ -14,11 +14,7 @@ Status icons used in the status column:
 ## Project Backlog
 | Target Milestone | Status             | Owner            | Issue Link       |
 | ---------------- | -------------      | ---------------- | ---------------- |
-
 | Sprint 1     | :x:  | Nick              | [Create empty LCD module](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/1) |
-
 | Sprint 1     | :red_circle:       | Nick              | [Add module to image](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/2) |
-
 | Sprint 1     | :red_circle:                 | Nick             | [Implement writing in LCD module](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/3) |
-
 | Sprint 2     | :red_circle:                 | Nick             | [Implement seeking in LCD module](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/3) |
