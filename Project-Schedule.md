@@ -24,7 +24,8 @@ Status icons used in the status column:
 | Sprint 2     | :red_circle:                 | Nick             | Implement seeking in LCD module |
 | Sprint 2     | :red_circle:                 | Nick             | Implement basic LCD control ioctl commands|
 | Sprint 2 | :red_circle: | Martin | [Test base read/write functionality of User program with LCD](https://github.com/cu-ecen-5013/final-project-male2376/issues/3) |
-| Sprint 2     | :red_circle:  | Martin             | Update userspace program to display VPN info |
+| Sprint 2 | :red_circle: | Martin | [Update userspace program with enhanced LCD module commands](https://github.com/cu-ecen-5013/final-project-male2376/issues/4) |
+| Sprint 3     | :red_circle:  | Martin             | Update userspace program to display VPN info |
 | Sprint 3     | :red_circle:   | Ayden              | Add custom VPN stuff to buildroot configuration and system startup |
 | Sprint 3     | :red_circle:                 | Nick             | Implement advanced LCD control ioctl commands |
 | Sprint 3     | :red_circle:  | Martin             | Update userspace program to display pretty VPN info using advanced ioctl commands |
