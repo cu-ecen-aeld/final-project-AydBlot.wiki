@@ -15,7 +15,7 @@ Status icons used in the status column:
 | Target Milestone | Status            | Owner    | Issue Link       |
 | ---------------- | -------------     | -------- | ---------------- |
 | Sprint 1         | :x:               | Nick     | [Create empty LCD module](https://github.com/cu-ecen-5013/final-project-AydBlot/issues/1) |
-| Sprint 1         | :x:               | Ayden    | Create starting buildroot config |
+| Sprint 1         | :x:               | Ayden    | [Create starting buildroot config](https://github.com/cu-ecen-5013/final-project-AydBlot/issues/4) |
 | Sprint 1         | :x:               | Martin   | [Create base userspace program for LCD](https://github.com/cu-ecen-5013/final-project-male2376/issues/1) |
 | Sprint 1         | :red_circle:      | Nick     | [Add module to image](https://github.com/cu-ecen-5013/final-project-AydBlot/issues/2) |
 | Sprint 1         | :red_circle:      | Nick     | [Implement writing in LCD module](https://github.com/cu-ecen-5013/final-project-AydBlot/issues/3) |
