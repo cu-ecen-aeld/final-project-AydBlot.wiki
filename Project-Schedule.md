@@ -23,7 +23,7 @@ Status icons used in the status column:
 | Sprint 2         | :x:               | Ayden    | [VPN loaded onto raspberry Pi](https://github.com/cu-ecen-5013/final-project-AydBlot/issues/5) |
 | Sprint 2         | :x:      | Nick     | Implement seeking in LCD module |
 | Sprint 2         | :x:      | Nick     | Implement basic LCD control ioctl commands|
-| Sprint 2         | :heavy_:      | Martin   | [Test base read/write functionality of User program with LCD](https://github.com/cu-ecen-5013/final-project-male2376/issues/3) |
+| Sprint 2         | :heavy_plus_sign:      | Martin   | [Test base read/write functionality of User program with LCD](https://github.com/cu-ecen-5013/final-project-male2376/issues/3) |
 | Sprint 2         | :red_circle:      | Martin   | [Update userspace program to work with LCD Module](https://github.com/cu-ecen-5013/final-project-male2376/issues/4) |
 | Sprint 3         | :red_circle:      | Martin   | Update userspace program to display VPN info |
 | Sprint 3         | :red_circle:      | Ayden    | Add custom VPN stuff to buildroot configuration and system startup |
