@@ -16,7 +16,7 @@ Status icons used in the status column:
 | ---------------- | -------------     | -------- | ---------------- |
 | Sprint 1         | :heavy_check_mark:               | Nick     | [Create empty LCD module](https://github.com/cu-ecen-5013/final-project-AydBlot/issues/1) |
 | Sprint 1         | :heavy_check_mark:               | Ayden    | [Create starting buildroot config](https://github.com/cu-ecen-5013/final-project-AydBlot/issues/4) |
-| Sprint 1         | :heavy_plus_sign: | Martin   | [Create base userspace program for LCD](https://github.com/cu-ecen-5013/final-project-male2376/issues/1) |
+| Sprint 1         | :heavy_check_mark: | Martin   | [Create base userspace program for LCD](https://github.com/cu-ecen-5013/final-project-male2376/issues/1) |
 | Sprint 1         | :heavy_check_mark:      | Nick     | [Add module to image](https://github.com/cu-ecen-5013/final-project-AydBlot/issues/2) |
 | Sprint 1         | :heavy_check_mark: | Martin   | [Receive LCD HW and test](https://github.com/cu-ecen-5013/final-project-male2376/issues/2) |
 | Sprint 2         | :heavy_plus_sign:      | Nick     | [Implement writing in LCD module](https://github.com/cu-ecen-5013/final-project-AydBlot/issues/3) |
