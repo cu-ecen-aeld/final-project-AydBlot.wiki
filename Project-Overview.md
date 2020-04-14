@@ -36,11 +36,11 @@ We will use the aesdchar driver as a reference on how to use the ioctl and llsee
 N/A
 
 # Source Code Organization 
-Ayden's repo will host the Buildroot Repository, Project Wiki, and individual issues at: https://github.com/cu-ecen-5013/final-project-AydBlot
+Ayden's repo will host the Buildroot Repository, Project Wiki, and individual issues [here](https://github.com/cu-ecen-5013/final-project-AydBlot)
 
-Nick's repo will host the Application and Module code and individual issues at: https://github.com/cu-ecen-5013/final-project-ssssNick
+Nick's repo will host the Application and Module code and individual issues [here](https://github.com/cu-ecen-5013/final-project-ssssNick)
 
-Martin's repo will host individual issues at: https://github.com/cu-ecen-5013/final-project-male2376
+Martin's repo will host individual issues [here](https://github.com/cu-ecen-5013/final-project-male2376)
 
 # Group Overview
 Ayden: Creating VPN server and Buildroot responsibilities.
