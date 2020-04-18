@@ -19,7 +19,7 @@ Status icons used in the status column:
 | Sprint 1         | :heavy_check_mark: | Martin   | [Create base userspace program for LCD](https://github.com/cu-ecen-5013/final-project-male2376/issues/1) |
 | Sprint 1         | :heavy_check_mark:      | Nick     | [Add module to image](https://github.com/cu-ecen-5013/final-project-AydBlot/issues/2) |
 | Sprint 1         | :heavy_check_mark: | Martin   | [Receive LCD HW and test](https://github.com/cu-ecen-5013/final-project-male2376/issues/2) |
-| Sprint 2         | :heavy_plus_sign:      | Nick     | [Implement writing in LCD module](https://github.com/cu-ecen-5013/final-project-AydBlot/issues/3) |
+| Sprint 2         | :heavy_check_mark:      | Nick     | [Implement writing in LCD module](https://github.com/cu-ecen-5013/final-project-AydBlot/issues/3) |
 | Sprint 2         | :heavy_plus_sign:               | Ayden    | [VPN loaded onto raspberry Pi](https://github.com/cu-ecen-5013/final-project-AydBlot/issues/5) |
 | Sprint 2         | :red_circle:               | Ayden    | [VPN dynamically configures itself on Pi](https://github.com/cu-ecen-5013/final-project-AydBlot/issues/6) |
 | Sprint 2         | :red_circle:      | Nick     | [Implement seeking in LCD module](https://github.com/cu-ecen-5013/final-project-ssssNick/issues/2) |
