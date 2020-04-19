@@ -25,7 +25,7 @@ Status icons used in the status column:
 | Sprint 2         | :heavy_check_mark:      | Martin   | [Test base write functionality of User program with I2C module](https://github.com/cu-ecen-5013/final-project-male2376/issues/3) |
 | Sprint 3         | :red_circle:      | Martin   | [Update userspace program to work with LCD Module](https://github.com/cu-ecen-5013/final-project-male2376/issues/4) |
 | Sprint 3         | :x:      | Nick     | [Implement seeking in LCD module](https://github.com/cu-ecen-5013/final-project-ssssNick/issues/2) |
-| Sprint 3         | :red_circle:      | Martin   | Update userspace program to display VPN info |
+| Sprint 3         | :red_circle:      | Martin   | [Update userspace program to display VPN info](https://github.com/cu-ecen-5013/final-project-male2376/issues/5) |
 | Sprint 3         | :red_circle:      | Ayden    | Add custom VPN stuff to buildroot configuration and system startup |
 | Sprint 3         | :x:      | Nick     | Implement LCD control ioctl commands |
 | Sprint 3         | :red_circle:      | Martin   | Check userspace program for error conditions and complete comments |
