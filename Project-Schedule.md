@@ -28,4 +28,4 @@ Status icons used in the status column:
 | Sprint 3         | :red_circle:      | Martin   | [Update userspace program to display VPN info](https://github.com/cu-ecen-5013/final-project-male2376/issues/5) |
 | Sprint 3         | :red_circle:      | Ayden    | Add custom VPN stuff to buildroot configuration and system startup |
 | Sprint 3         | :x:      | Nick     | Implement LCD control ioctl commands |
-| Sprint 3         | :red_circle:      | Martin   | Check userspace program for error conditions and complete comments |
+| Sprint 3         | :red_circle:      | Martin   | [Check userspace program for error conditions and complete comments](https://github.com/cu-ecen-5013/final-project-male2376/issues/6) |
