@@ -3,7 +3,7 @@
 This page provides an overview of Nick Brubaker's contribution to the AESD Final Project Linux VPN Server with Display
 
 # Video Outline
-See <TODO: insert link to video>
+See https://drive.google.com/file/d/1ZPyHUytjEsKilUFNFa3QLEsZ5tewKJ9q/view?usp=sharing
 
 The video demonstrates:
 * LCD initialization by startup scripts that load driver module
