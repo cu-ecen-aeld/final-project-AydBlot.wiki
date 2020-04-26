@@ -28,5 +28,5 @@ Status icons used in the status column:
 | Sprint 3         | :heavy_plus_sign:      | Martin   | [Update userspace program to display VPN info](https://github.com/cu-ecen-5013/final-project-male2376/issues/5) |
 | Sprint 3         | :heavy_plus_sign:     | Ayden    | [Add custom VPN to buildroot configuration and system startup and ensure VPN info displays on LCD](https://github.com/cu-ecen-5013/final-project-AydBlot/issues/7) |
 | Sprint 3         | :heavy_check_mark:      | Nick     | [Implement clear LCD screen ioctl command](https://github.com/cu-ecen-5013/final-project-ssssNick/issues/3) |
-| Sprint 3         | :heavy_check_mark:      | Nick     | [Write userspace program to test and demonstrate module functionality](https://github.com/cu-ecen-5013/final-project-ssssNick/issues/4) |
+| Sprint 3         | :heavy_check_mark:      | Nick     | [Write program to test and demonstrate module functionality](https://github.com/cu-ecen-5013/final-project-ssssNick/issues/4) |
 | Sprint 3         | :heavy_plus_sign:      | Martin   | [Check userspace program for error conditions and complete comments](https://github.com/cu-ecen-5013/final-project-male2376/issues/6) |
