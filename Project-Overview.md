@@ -60,7 +60,7 @@ Nick Brubaker
 Link: https://github.com/cu-ecen-5013/final-project-AydBlot/wiki/Project-Schedule
 
 # Student Video Demos
-Nick:
+Nick: https://github.com/cu-ecen-5013/final-project-AydBlot/wiki/Nick's-Final-Project-Video
 
 Martin:
 
