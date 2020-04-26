@@ -58,3 +58,8 @@ Nick Brubaker
 
 # Schedule Page
 Link: https://github.com/cu-ecen-5013/final-project-AydBlot/wiki/Project-Schedule
+
+# Student Video Demos
+Nick:
+Martin:
+Ayden:
