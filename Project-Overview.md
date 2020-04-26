@@ -21,14 +21,13 @@ The Raspberry Pi already has a built in module for I2C, this can be [enabled in 
 We intend to purchase our own hardware for this project.
 
 # Open Source Projects
-We used an open source [user space LCD driver .c file](https://github.com/eeenjoy/I2C_LCD2004/blob/master/For_Raspberry_Pi/C/i2c_lcd2004_test.c) as a starting and fallback point, this code allowed us to better as understand how to use the I2C module to communicate with the LCD. 
+We used an open source [user space LCD driver .c file](https://github.com/eeenjoy/I2C_LCD2004/blob/master/For_Raspberry_Pi/C/i2c_lcd2004_test.c) as a reference and starting point, this code allowed us to better as understand how to use the I2C module to communicate with the LCD. 
 
 # Previously used Content
 We used the aesdchar driver as a reference on how to use the ioctl and llseek function to issue commands to the LCD.
 
 # New Content
 * We have not created a Buildroot image for a Raspberry Pi before. 
-* We have not used a module (the I2C module) within another module (LCD module) before. 
 * We have not created a module that interacts with hardware before. 
 * We have not configured a VPN server to be running on a Linux image. 
 
