@@ -12,7 +12,7 @@ The video demonstrates:
 
 ## Challenges
 My most difficult challenges faced when implementing this project were:
-* Figuring out how to do I2C reads and writes in a Linux kernel module
+* Figuring out how to do I2C writes in a Linux kernel module
 * Mapping logical f_pos to actual positions on the LCD screen
 * Debugging module functions that couldn't be tested from the command line
 
