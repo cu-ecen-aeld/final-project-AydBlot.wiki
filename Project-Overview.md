@@ -6,7 +6,7 @@ We have created a Linux image that contains a VPN server to be used from within 
 
 
 # Target Build System
-We intend to use buildroot to generate the image as it already has the capabilities to do so. 
+We used buildroot to generate the image as it already had the capabilities to do so. 
 
 # Hardware Platform
 We intend to use the Raspberry Pi 3b+.
