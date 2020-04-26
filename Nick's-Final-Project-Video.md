@@ -1,6 +1,6 @@
 # Overview
 
-This page provides an overview of Nick Brubaker's contribution to the AESD Final Project Linux VPN Server with Display
+This page provides an overview of Nick Brubaker's contribution to the AESD Final Project **Linux VPN Server with Display**
 
 # Video Outline
 See https://drive.google.com/file/d/1ZPyHUytjEsKilUFNFa3QLEsZ5tewKJ9q/view?usp=sharing
