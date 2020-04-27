@@ -3,7 +3,7 @@
 This page provides an overview of Martin Lennartz's contribution to the AESD Final Project **Linux VPN Server with Display**
 
 # Video Outline
-See [here for video outline]().
+See [here for video outline](https://drive.google.com/open?id=13JhE5eU9pBLqTmjDhGFlXX3h4fk6F5Cl).
 
 The video demonstrates:
 * The userspace program's test ability to take multiple process streams of input into a single output process.
