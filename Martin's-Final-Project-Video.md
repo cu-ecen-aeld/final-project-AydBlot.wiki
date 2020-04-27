@@ -3,7 +3,7 @@
 This page provides an overview of Martin Lennartz's contribution to the AESD Final Project **Linux VPN Server with Display**
 
 # Video Outline
-To be added
+See [here for video outline]().
 
 The video demonstrates:
 * B1
