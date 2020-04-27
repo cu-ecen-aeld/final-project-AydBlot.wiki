@@ -14,7 +14,7 @@ The video demonstrates:
 My most difficult challenges faced when implementing this project were:
 * Creating the Makefile using multiple files into a single project in a sub-directory using buildroot.
 * Developing a system of many-to-one process flow using non-blocking named pipe and shared memory.
-* Accessing specific system information from userspace.
+* Accessing specific system information from userspace such as IP and host information.
 
 ## Lessons Learned
 The most important topics I learned from this project were:
