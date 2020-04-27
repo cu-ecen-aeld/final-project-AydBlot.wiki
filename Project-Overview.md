@@ -1,5 +1,5 @@
 # Overview
-We have created a Linux image that contains a VPN server to be used from within someone's home. This image can be loaded onto a Raspberry Pi 3b+. There is an attached LCD that displays the status of the VPN including the number of clients currently connected, the static IP address of the device, and the status of the network. A kernel module was created that interfaces with the LCD and allows us to issue write, clear, and move cursor commands.
+We have created a Linux image that contains a VPN server to be used from within someone's home. This image can be loaded onto a Raspberry Pi 3b+. There is an attached LCD that displays the current time, the static IP address of the device, and the status of the network (connected device IP). A kernel module was created that interfaces with the LCD and allows us to issue write, clear, and move cursor commands.
 
 
 ![Project Block Diagram](https://github.com/cu-ecen-5013/final-project-AydBlot/blob/master/ECEN5013_diagram_finalProject.png)
