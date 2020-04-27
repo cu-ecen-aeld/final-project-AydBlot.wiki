@@ -3,7 +3,7 @@
 This page provide's an overview of Ayden Blotnick's contribution to the AESD Final Project Raspberry Pi VPN server.
 
 # Video Outline
-See <TODO: insert link to video>
+[Please click here to access the video](https://drive.google.com/file/d/1dpc_a0yku4O3qNK9Fvo7zUvJDeQ945Wv/view?usp=sharing)
 
 The video demonstrates:
 * Creation of server and client certificates and keys.
