@@ -58,6 +58,9 @@ Nick Brubaker
 # Schedule Page
 Link: https://github.com/cu-ecen-5013/final-project-AydBlot/wiki/Project-Schedule
 
+# Future Work
+Future work possible can be configuring a static IP address on your network for the Pi, and configuring port forwarding on your router on port 1194 to the static IP address of the VPN server so that one can access the VPN server outside their local network.
+
 # Student Video Demos
 Nick: https://github.com/cu-ecen-5013/final-project-AydBlot/wiki/Nick's-Final-Project-Video
 
