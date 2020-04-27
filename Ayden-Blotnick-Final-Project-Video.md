@@ -8,7 +8,6 @@ This page provide's an overview of Ayden Blotnick's contribution to the AESD Fin
 The video demonstrates:
 * Creation of server and client certificates and keys.
 * Firewall rules that allow the server to propagate traffic to the gateway. 
-* Dynamic IP address assigning for the vpn server.
 * Connection of client to server and functional client through the vpn.
 
 ## Challenges
