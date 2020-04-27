@@ -61,6 +61,6 @@ Link: https://github.com/cu-ecen-5013/final-project-AydBlot/wiki/Project-Schedul
 # Student Video Demos
 Nick: https://github.com/cu-ecen-5013/final-project-AydBlot/wiki/Nick's-Final-Project-Video
 
-Martin:
+Martin: https://github.com/cu-ecen-5013/final-project-AydBlot/wiki/Martin's-Final-Project-Video
 
 Ayden:
