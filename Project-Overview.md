@@ -63,4 +63,4 @@ Nick: https://github.com/cu-ecen-5013/final-project-AydBlot/wiki/Nick's-Final-Pr
 
 Martin: https://github.com/cu-ecen-5013/final-project-AydBlot/wiki/Martin's-Final-Project-Video
 
-Ayden:
+Ayden: https://github.com/cu-ecen-5013/final-project-AydBlot/wiki/Ayden-Blotnick-Final-Project-Video
