@@ -63,9 +63,9 @@ Future work possible can be configuring a static IP address on your network for 
 
 # VPN setup steps:
 
-1.Boot SD card image and login
+1. Boot SD card image and login
 
-2.Check the ip address of the device with the command "ip addr" (if none is there run the command "ifup wlan0"). Can test by pinging google or something.
+2. Check the ip address of the device with the command "ip addr" (if none is there run the command "ifup wlan0"). Can test by pinging google or something.
 
 3. Edit the file "/etc/network/vpn_ip_address.txt" to include the IP address that you just saw.
 
