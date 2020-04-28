@@ -61,6 +61,25 @@ Link: https://github.com/cu-ecen-5013/final-project-AydBlot/wiki/Project-Schedul
 # Future Work
 Future work possible can be configuring a static IP address on your network for the Pi, and configuring port forwarding on your router on port 1194 to the static IP address of the VPN server so that one can access the VPN server outside their local network.
 
+# VPN setup steps:
+
+1.Boot SD card image and login
+
+2.Check the ip address of the device with the command "ip addr" (if none is there run the command "ifup wlan0"). Can test by pinging google or something.
+
+3. Edit the file "/etc/network/vpn_ip_address.txt" to include the IP address that you just saw.
+
+4. Run the script "/usr/startupscripts/vpn_setup.sh" (this may take a while ~5-15min).
+
+5. To test on linux, install openvpn with "sudo apt-get install openvpn". To test on windows install the windows openvpn client GUI.
+
+6. Export the files inside "/etc/openvpn/client/* to your local PC, wherever you want to run the client. (If you are on linux, rename client01.ovpn to client.conf and place inside /etc/openvpn/ alongside other imported files: ca.crt, client01.crt, client01.key)
+
+7. On linux: run the command "sudo systemctl start openvpn" then "sudo service openvpn@client start" you can confirm the connection is valid by pinging 10.5.0.1 (the vpn server ip tunnel) or pinging google. On windows, make sure all the files exported earlier are in the same directory and drag and drop the .ovpn file into the openvpn gui.
+
+Included buildroot modules and binaries:
+Ntpd, iptables, wpa_supplicant and respective configuration files, wifi modules, tun modules, easyrsa binary, i2c modules for lcd, openvpn and respective configuration files. 
+
 # Student Video Demos
 Nick: https://github.com/cu-ecen-5013/final-project-AydBlot/wiki/Nick's-Final-Project-Video
 
